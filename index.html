@@ -73,6 +73,9 @@ p{color:var(--oliva)}
 .fecha{display:flex;align-items:center;justify-content:center;font:600 26px 'Cormorant Garamond',serif;text-transform:uppercase;letter-spacing:3px}
 .fecha span{padding:2px 14px}
 .fecha span+span{border-left:1px solid #b8922e}
+/* Portada en blanco con brillo */
+#portada,#portada h1,#portada p,#portada .fecha{color:#fff;text-shadow:0 0 6px #fff8d0,0 0 14px #e8c34a,0 2px 8px #5c4a0c}
+#portada .fecha span+span{border-color:#fff}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none;filter:none}.chispa{display:none}}
 </style>
 </head>
